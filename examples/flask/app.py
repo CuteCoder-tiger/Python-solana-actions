@@ -73,10 +73,10 @@ def get_actions_memo():
 @return_json
 def post_actions_memo():
     body = request.get_json(force=True)
-    # FIXME: add some validation to body!
+    # NOTE: you may want to do validation here
 
     account = Pubkey.from_string(body["account"])
-    # FIXME: do some basic validation and exception handling
+    # NOTE: do some basic validation and exception handling
 
     connection = Client(SOLANA_API)
     latest_block_hash = connection.get_latest_blockhash()
